@@ -20,7 +20,7 @@ Clinova is an intelligent medical education platform that helps medical students
 
 ## Team
 
-- **Backend:** Amr & Abdullah
+- **Backend:** Amr 
 - **Admin Dashboard:** Amr
 - **Flutter:** Mohamed & Mahmoud
 - **AI:** Fouad & Ahmed
