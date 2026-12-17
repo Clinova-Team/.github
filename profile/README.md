@@ -8,7 +8,7 @@ Clinova is an intelligent medical education platform that helps medical students
 | --- | --- |
 | Backend API | Implemented / in progress |
 | Admin Dashboard | Implemented / in progress |
-| Flutter mobile app | Planned |
+| Flutter mobile app | Implemented / in progress |
 | AI service | Planned |
 
 ## Tech stack
